@@ -157,7 +157,7 @@
                                     </div>
                                     <div class="disc">
                                         <span>Work with us</span>
-                                        <a href="mailto:nfo@phoenixservices.trading">info@phoenixservices.trading</a>
+                                        <a href="mailto:admin@phoenixservices.trading">admin@phoenixservices.trading</a>
                                     </div>
                                 </div>
                             </div>
@@ -241,7 +241,7 @@
                         <!-- single -->
                         <div class="single">
                             <i class="fas fa-envelope"></i>
-                            <a href="mailto:nfo@phoenixservices.trading">info@phoenixservices.trading</a>
+                            <a href="mailto:admin@phoenixservices.trading">admin@phoenixservices.trading</a>
                         </div>
                         <!-- single ENd -->
                         <!-- single -->
