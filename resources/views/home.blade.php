@@ -33,7 +33,7 @@
 
         <div class="email-area-left">
             <i class="fa-regular fa-envelope"></i>
-            <a href="mailto:info@phoeniservices.trading">info@phoeniservices.trading</a>
+            <a href="mailto:admin@phoeniservices.trading">admin@phoeniservices.trading</a>
         </div>
 
         {{-- <div class="language-area">
@@ -61,7 +61,18 @@
                             <img src="assets/images/about/13.jpg" alt="about">
                         </div>
                         <div class="progress-circle-main-wrapper">
-
+                            <div class="progress-area-wrapper images-r">
+                                {{-- <div class="single-progress-circle">
+                                    <svg class="radial-progress" data-countervalue="80" viewBox="0 0 80 80">
+                                        <circle class="bar-static" cx="40" cy="40" r="35"></circle>
+                                        <circle class="bar--animated" cx="40" cy="40" r="35"
+                                            style="stroke-dashoffset: 217.8;"></circle>
+                                        <text class="countervalue start" x="50%" y="55%"
+                                            transform="matrix(0, 1, -1, 0, 80, 0)">80</text>
+                                    </svg>
+                                </div> --}}
+                                <h5 class="title">ARSP Approved</h5>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -281,4 +292,28 @@
         </div>
     </div>
     <!-- appoinment  area end -->
+
+    <!-- rts cta area start -->
+    <div class="rts-cts-area-start bg_cts-10 bg_iamge ptb--95">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="cta-style-10-wrapper">
+                        <div class="left-side">
+                            <h3 class="title" style="color: #25e254">
+                                Get In Touch With Us <br> On WhatsApp!
+                            </h3>
+                        </div>
+                        <div class="right-side">
+                            <a href="https://wa.me/qr/QDU53PZR4ZZKL1">
+                                <img src="{{ asset('assets/images/qr-code.png') }}" style="max-width: 30%; float: right"
+                                    alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- rts cta area end -->
 @endsection
